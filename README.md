@@ -14,12 +14,6 @@ A professional, beginner-friendly machine learning project that predicts product
 
 This project demonstrates how machine learning can help businesses make smarter marketing decisions. By analyzing historical advertising data, the model learns relationships between marketing spend and sales performance and predicts expected sales for new budget inputs.
 
-### Why this project matters
-- Helps understand the impact of advertising channels on revenue
-- Shows how data science can support business planning
-- Provides an easy-to-use web interface for predictions and insights
-
----
 
 ## 2. ❓ Problem Statement
 
@@ -93,71 +87,7 @@ Sales-Prediction-ML/
 └── README.md                # Project documentation
 ```
 
----
-
-## 8. ⚙️ Installation Guide
-
-### Step 1: Clone the repository
-
-```bash
-git clone <your-repo-link>
-cd Sales-Prediction-ML
-```
-
-### Step 2: Create a virtual environment
-
-```bash
-python -m venv venv
-```
-
-### Step 3: Activate the environment
-
-#### Windows
-```bash
-venv\Scripts\activate
-```
-
-#### macOS/Linux
-```bash
-source venv/bin/activate
-```
-
-### Step 4: Install dependencies
-
-```bash
-pip install streamlit pandas numpy matplotlib seaborn scikit-learn plotly
-```
-
----
-
-## 9. ▶️ How to Run the Project
-
-Run the app using:
-
-```bash
-streamlit run task5.py
-```
-
-Then open the local URL shown in the terminal (usually http://localhost:8501).
-
----
-
-## 10. 📸 Screenshots Section
-
-> Add your own screenshots here for a polished GitHub portfolio presentation.
-
-### Dashboard Preview
-![Dashboard Screenshot Placeholder](https://via.placeholder.com/800x450?text=Dashboard+Preview)
-
-### Prediction Interface
-![Prediction Screenshot Placeholder](https://via.placeholder.com/800x450?text=Prediction+Interface)
-
-### Analytics View
-![Analytics Screenshot Placeholder](https://via.placeholder.com/800x450?text=Analytics+View)
-
----
-
-## 11. 🤖 Model Information
+## 8. 🤖 Model Information
 
 The current model uses Linear Regression, which is a simple but effective algorithm for predicting continuous values such as sales.
 
@@ -171,7 +101,7 @@ During validation in this workspace, the model achieved an approximate R² score
 
 ---
 
-## 12. 🚀 Future Enhancements
+## 9. 🚀 Future Enhancements
 
 - Add more advanced models such as Random Forest or XGBoost
 - Include feature engineering for better accuracy
@@ -179,38 +109,6 @@ During validation in this workspace, the model achieved an approximate R² score
 - Deploy the app on Streamlit Cloud or Render
 - Improve visuals with custom charts and business insights
 
----
-
-## 13. 🎓 Learning Outcomes
-
-This project helps you learn:
-- how machine learning works in a real application,
-- how to train and evaluate a regression model,
-- how to build an interactive dashboard with Streamlit,
-- and how to connect data analysis with business decision-making.
-
----
-
-## 14. 👩‍💻 Author
-
-Created by: Your Name  
-Project Type: Internship / Academic ML Project  
-Focus Area: Sales Prediction, Data Science, Streamlit App Development
-
----
-
-## 15. 📜 License
-
-This project is licensed under the MIT License.
-
-You are free to use, modify, and share this project for educational and personal purposes.
-
----
-
-## ✅ Summary
-
-This project is a strong addition to your GitHub portfolio because it combines:
-- Python programming,
 - machine learning,
 - data visualization,
 - and a polished user interface.
